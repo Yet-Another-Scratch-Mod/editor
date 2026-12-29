@@ -1,3 +1,4 @@
+
 name: Build & Deploy
 
 on:
@@ -7,7 +8,7 @@ on:
 
 permissions:
   contents: write
-  
+
 concurrency:
   group: github-pages
   cancel-in-progress: true
@@ -31,6 +32,9 @@ jobs:
         run: npm run build
         env:
           NODE_ENV: production
+
+      - name: Copy CNAME
+        run: cp static/CNAME build/CNAME
 
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
