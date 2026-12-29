@@ -3,7 +3,7 @@ import sharedMessages from '../shared-messages';
 
 let messages = defineMessages({
     meow: {
-        defaultMessage: 'Meow',
+        defaultMessage: 'bark',
         description: 'Name for the meow sound',
         id: 'gui.defaultProject.meow'
     },
